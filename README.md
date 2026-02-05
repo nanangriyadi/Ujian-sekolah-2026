@@ -74,7 +74,7 @@ ujian-online/
 ```sql
 1. Buka phpMyAdmin (http://localhost/phpmyadmin)
 2. Buat database baru: "ujian_online"
-3. Import file database.sql
+3. Import dari folder database file ujian_online.sql
 ```
 
 ### 3. Setup Files
