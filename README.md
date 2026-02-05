@@ -279,7 +279,7 @@ Sistem ini dibuat untuk keperluan pendidikan dan dapat dimodifikasi sesuai kebut
 
 ## 🎉 SELAMAT MENGGUNAKAN!
 
-Sistem Ujian Online siap digunakan. Jika ada pertanyaan atau saran, silakan hubungi administrator.
+Sistem Ujian Online siap digunakan. Jika ada pertanyaan atau saran, silakan hubungi saja.
 
 ---
 **© 2024 Sistem Ujian Online - All Rights Reserved**
